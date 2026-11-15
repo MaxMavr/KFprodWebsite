@@ -1,0 +1,37 @@
+.grid-container .grid-item.floating-images {
+  position: relative;
+  overflow: visible;
+  isolation: isolate;
+  z-index: 1;
+}
+
+.floating-images > .grid-item-title {
+  position: relative;
+  z-index: 2;
+}
+
+.floating-image-scene {
+  position: absolute;
+  inset: 25% 0 0;
+  perspective: 800px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.floating-image {
+  position: absolute;
+  left: var(--image-x);
+  top: var(--image-y);
+  display: block;
+  width: var(--image-width);
+  height: auto;
+  max-width: none;
+  transform: translate(-50%, -50%) rotate(calc(var(--image-angle, 0) * 1deg));
+  box-shadow: 0px 12px 24px -12px var(--shadow-color);
+}
+
+@media (max-width: 800px) {
+  .floating-image-scene {
+    inset: 8% 0;
+  }
+}
