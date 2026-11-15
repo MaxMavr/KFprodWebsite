@@ -3,17 +3,20 @@ function createViewerOverlay(mediaElement) {
   viewerOverlayElement.classList.add("overlay-background");
   viewerOverlayElement.appendChild(mediaElement);
 
-  viewerOverlayElement.addEventListener("pointerup", (e) => {
+  function closeOverlay() {
+    document.removeEventListener("keydown", handleKeydown);
     viewerOverlayElement.classList.remove("is-visible");
     setTimeout(() => viewerOverlayElement.remove(), 300);
-  });
+  }
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
+  function handleKeydown(e) {
+    if (e.key === "Escape") {
       closeOverlay();
-      document.removeEventListener('keydown', handleKeydown);
     }
-  });
+  }
+
+  viewerOverlayElement.addEventListener("pointerup", closeOverlay);
+  document.addEventListener("keydown", handleKeydown);
 
   return viewerOverlayElement;
 }

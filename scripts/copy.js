@@ -1,9 +1,10 @@
 const copyToClipboard = async (text) => {
   try {
     await navigator.clipboard.writeText(text);
+    return true;
   } catch (error) {
     console.error('Ошибка копирования:', error);
-    throw error;
+    return false;
   }
 };
 
@@ -19,8 +20,9 @@ const initCopyButtons = () => {
       return;
     }
     
-    button.addEventListener('pointerup', () => {
-      copyToClipboard(textToCopy);
+    button.addEventListener('pointerup', async () => {
+      const success = await copyToClipboard(textToCopy);
+      button.dispatchEvent(new CustomEvent('copy-result', { detail: { success } }));
     });
   });
 };

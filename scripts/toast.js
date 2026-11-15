@@ -67,14 +67,18 @@ const initToastButtons = () => {
       return;
     }
     
-    button.addEventListener('pointerup', () => {
+    const eventName = button.classList.contains('copy-button') ? 'copy-result' : 'pointerup';
+    button.addEventListener(eventName, (event) => {
       if (isMobile() && mobileDisabled) {
         return;
       }
       
       toastContainer.style.display = "flex";
       
-      const toast = createToast(image, message, counter);
+      const toastMessage = eventName === 'copy-result' && !event.detail.success
+        ? 'Не удалось скопировать'
+        : message;
+      const toast = createToast(image, toastMessage, counter);
       toastContainer.appendChild(toast);
 
       requestAnimationFrame(() => {

@@ -21,7 +21,6 @@ function positionFloatingImage(image, index, count) {
   const angleValue = imageStyle.getPropertyValue('--image-angle').trim();
   const baseAngle = angleValue ? Number(angleValue) : -16 + position * 32;
 
-  // Keep values from the markup; calculate only missing positions and angles.
   if (!imageStyle.getPropertyValue('--image-x').trim()) {
     image.style.setProperty('--image-x', `${18 + position * 64}%`);
   }
