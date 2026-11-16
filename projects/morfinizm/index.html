@@ -15,6 +15,7 @@
     <link rel="stylesheet" type="text/css" href="/styles/base.css" />
     <link rel="stylesheet" type="text/css" href="/styles/projects-grid.css" />
     <link rel="stylesheet" type="text/css" href="/styles/projects.css" />
+    <link rel="stylesheet" type="text/css" href="/styles/horizontal-scroll.css" />
     <link rel="stylesheet" type="text/css" href="/styles/logos-draft.css" />
     <link rel="stylesheet" type="text/css" href="/styles/full-screen.css" />
     <link rel="stylesheet" type="text/css" href="project.css" />
@@ -379,15 +380,17 @@
               </a>
               <span class="minor">Regular</span>
             </div>
-            <p style="font-family: Morfin; font-size: 53px">
-              А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я
-            </p>
-            <p style="font-family: Morfin; font-size: 53px">
-              A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
-            </p>
-            <p style="font-family: Morfin; font-size: 53px">
-              0 1 2 3 4 5 6 7 8 9 ! ? @ # $ % & * № ( )
-            </p>
+            <div class="font-sample horizontal-scroll-container">
+              <p style="font-family: Morfin; font-size: 53px">
+                А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я
+              </p>
+              <p style="font-family: Morfin; font-size: 53px">
+                A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+              </p>
+              <p style="font-family: Morfin; font-size: 53px">
+                0 1 2 3 4 5 6 7 8 9 ! ? @ # $ % & * № ( )
+              </p>
+            </div>
 
             <div class="button-container">
               <a
@@ -465,6 +468,8 @@
     <!--#include virtual="/plug-in-elements/sticky-footer.html" -->
 
     <script src="project.js"></script>
+    <script src="/scripts/horizontal-scroll.js"></script>
+    <script src="/scripts/font-card.js"></script>
     <script src="/scripts/lang&theme.js"></script>
     <script src="/scripts/hlink.js"></script>
     <script src="/scripts/toast.js"></script>

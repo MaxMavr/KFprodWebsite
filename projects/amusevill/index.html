@@ -15,6 +15,7 @@
     <link rel="stylesheet" type="text/css" href="/styles/projects-grid.css"/>
     <link rel="stylesheet" type="text/css" href="/styles/poster-grid.css"/>
     <link rel="stylesheet" type="text/css" href="/styles/projects.css" />
+    <link rel="stylesheet" type="text/css" href="/styles/horizontal-scroll.css" />
     <link rel="stylesheet" type="text/css" href="project.css" />
 
     <!--#include virtual="/plug-in-elements/yandex-metrika-counter.html" -->
@@ -205,15 +206,17 @@
               <h3>Intro</h3>
               <span class="minor">Regular</span>
             </div>
-            <p style="font-family:Intro;">
-              А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я
-            </p>
-            <p style="font-family:Intro;">
-              A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
-            </p>
-            <p style="font-family:Intro;">
-              0 1 2 3 4 5 6 7 8 9 ! ? @ &
-            </p>
+            <div class="font-sample horizontal-scroll-container">
+              <p style="font-family:Intro;">
+                А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я
+              </p>
+              <p style="font-family:Intro;">
+                A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+              </p>
+              <p style="font-family:Intro;">
+                0 1 2 3 4 5 6 7 8 9 ! ? @ &
+              </p>
+            </div>
             <div class="button-container">
               <a href="https://fontstorage.com/ru/font/fontfabric/intro" class="button fontstorage"></a>
               <a href="https://fonts-online.ru/fonts/intro" class="button fonts-online"></a>
@@ -267,6 +270,8 @@
     <!--#include virtual="/plug-in-elements/sticky-footer.html" -->
 
     <script src="project.js"></script>
+    <script src="/scripts/horizontal-scroll.js"></script>
+    <script src="/scripts/font-card.js"></script>
     <script src="/scripts/lang&theme.js"></script>
     <script src="/scripts/color-palette.js"></script>
     <script src="/scripts/hlink.js"></script>

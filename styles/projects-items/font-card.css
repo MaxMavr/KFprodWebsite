@@ -1,48 +1,85 @@
+@property --font-fade-left {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: black;
+}
+
+@property --font-fade-right {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: black;
+}
+
 .font-cards {
   display: flex;
-  gap: 20px;
+  gap: var(--gap-block);
 }
 
 .font-card {
+  --fade-width: 10%;
+  --fade-duration: 0.3s;
+
   display: flex;
-  gap: 12px;
+  gap: var(--gap-element);
   flex-direction: column;
   flex-grow: 1;
   overflow: hidden;
-  border-radius: 20px;
-  padding: 20px;
-  background-color: #f2f3f5;
+  border-radius: var(--border-radius);
+  padding: var(--padding-medium);
   background-color: var(--bg-accent-color);
 }
 
 .font-card .font-name {
   display: flex;
-  column-gap: 20px;
+  column-gap: var(--gap-block);
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
 }
 
 .font-card p {
-  display: block;
   white-space: nowrap;
+}
+
+.font-card > p {
+  --font-fade-right: transparent;
   overflow: hidden;
-  margin: 0;
-  width: auto;
+}
 
-  -webkit-mask: linear-gradient(to right black 70%, transparent 100%);
-  mask: linear-gradient(to right black 70%, transparent 100%);
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
+.font-card > p,
+.font-card .font-sample {
+  mask-image: linear-gradient(
+    to right,
+    var(--font-fade-left),
+    black var(--fade-width),
+    black calc(100% - var(--fade-width)),
+    var(--font-fade-right)
+  );
+}
 
-  background: linear-gradient(to right, var(--text-color, #f2f3f5) 70%, transparent 100%);
-  background-clip: text;
-  color: #00000000;
-  color: transparent;
+.font-card .font-sample {
+  display: flex;
+  flex-direction: column;
+  gap: inherit;
+  transition:
+    --font-fade-left var(--fade-duration) cubic-bezier(0.4, 0, 1, 1),
+    --font-fade-right var(--fade-duration) cubic-bezier(0.4, 0, 1, 1);
+}
+
+.font-card .font-sample.can-scroll-left {
+  --font-fade-left: transparent;
+}
+
+.font-card .font-sample.can-scroll-right {
+  --font-fade-right: transparent;
+}
+
+.font-card .font-sample p {
+  width: max-content;
 }
 
 .font-cards + .font-cards {
-  margin-top: -20px;
+  margin-top: calc(0px - var(--gap-block));
 }
 
 @media (max-width: 800px) {
@@ -50,7 +87,6 @@
     flex-direction: column;
 
     width: 100vw;
-    max-width: 1920px;
     align-self: center;
   }
 
