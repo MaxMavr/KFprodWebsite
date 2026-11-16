@@ -10,3 +10,8 @@
   font-weight: normal;
   line-height: 80%;
 }
+
+.logo-demonstration > .big > #snake {
+  height: auto;
+  aspect-ratio: 1745 / 720;
+}
