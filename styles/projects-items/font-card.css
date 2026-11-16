@@ -1,9 +1,9 @@
-.font-demonstration-container {
+.font-cards {
   display: flex;
   gap: 20px;
 }
 
-.font-demonstration {
+.font-card {
   display: flex;
   gap: 12px;
   flex-direction: column;
@@ -15,7 +15,7 @@
   background-color: var(--bg-accent-color);
 }
 
-.font-demonstration .font-name {
+.font-card .font-name {
   display: flex;
   column-gap: 20px;
   flex-wrap: wrap;
@@ -23,7 +23,7 @@
   align-items: baseline;
 }
 
-.font-demonstration p {
+.font-card p {
   display: block;
   white-space: nowrap;
   overflow: hidden;
@@ -41,12 +41,12 @@
   color: transparent;
 }
 
-.font-demonstration-container + .font-demonstration-container {
+.font-cards + .font-cards {
   margin-top: -20px;
 }
 
 @media (max-width: 800px) {
-  .font-demonstration-container {
+  .font-cards {
     flex-direction: column;
 
     width: 100vw;
@@ -54,7 +54,7 @@
     align-self: center;
   }
 
-  .font-demonstration {
+  .font-card {
     border-radius: 0;
   }
 }
