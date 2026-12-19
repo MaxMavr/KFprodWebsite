@@ -5,6 +5,7 @@ const SCROLL_STEP = 15;
 const header = document.querySelector('.main-header');
 const plug = document.querySelector('.main-header-plug');
 const scrollArrow = document.getElementById('scroll-arrow');
+const handleHeaderScroll = throttle(narrowHeader, SCROLL_DELAY);
 
 if (!header || !plug || !scrollArrow) {
 	console.warn('Не найдены необходимые DOM элементы');
@@ -17,7 +18,7 @@ function initHeader() {
     
     scrollArrow?.addEventListener('click', performSmallScroll);
     
-    window.addEventListener('scroll', throttle(narrowHeader, SCROLL_DELAY));
+    window.addEventListener('scroll', handleHeaderScroll);
     
     narrowHeader();
 }
@@ -33,6 +34,7 @@ function narrowHeader() {
     if (getScrollY() >= SCROLL_THRESHOLD) {
         header?.classList.add('narrow');
         plug?.classList.add('narrow');
+        window.removeEventListener('scroll', handleHeaderScroll);
     }
 }
 
