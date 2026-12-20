@@ -8,6 +8,6 @@ python tools/stats_site.py
 ```
 
 `build_site.py` меняет только `service-pages/all-pages/index.html`, `.htaccess` и бейдж версии в корневом `README.md`.
-После успешной сборки добавляет эти три файла в staged и выводит сообщение `chore v<версия>`. Коммит не создаётся.
+После успешной сборки добавляет эти три файла и `tools/build_site.py` в staged и выводит сообщение `chore v<версия>`. Коммит не создаётся.
 
 `check_site.py` и `stats_site.py` файлы сайта не изменяют.

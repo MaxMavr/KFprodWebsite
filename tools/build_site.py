@@ -9,8 +9,8 @@ from utils.list_projects import get_page_folders
 from utils.site import SITE_ROOT
 
 
-VERSION = "1.3.3"
-VERSION_NAME = "Бета «Тихая»"
+VERSION = "1.4.0"
+VERSION_NAME = "Бета «Шустрая»"
 
 
 def main() -> int:
@@ -41,6 +41,7 @@ def main() -> int:
         return 1
 
     filenames = [path.relative_to(SITE_ROOT).as_posix() for path in results]
+    filenames.append("tools/build_site.py")
     try:
         subprocess.run(
             [

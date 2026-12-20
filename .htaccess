@@ -1,4 +1,4 @@
-# 05.08.2026 01:57
+# 20.12.2026 06:44
 
 # Включаем необходимые модули
 Options +Includes -Indexes
@@ -77,7 +77,7 @@ RewriteRule ^(contacts|contact|c|socials|s|vk|tg)/?$ /social/ [R=301,L,NC]
 
 
 # Articles
-RewriteRule ^(artemy|b-612|community-circle|crystallization|nicotine|quiet-dan)/?$ /articles/$1/ [R=301,L,NC]
+RewriteRule ^(artemy|b\-612|community\-circle|crystallization|nicotine|quiet\-dan)/?$ /articles/$1/ [R=301,L,NC]
 
 
 # Fonts
@@ -85,16 +85,16 @@ RewriteRule ^(melectron|morfin|nuqun)/?$ /fonts/$1/ [R=301,L,NC]
 
 
 # Other pages
-RewriteRule ^(crown-caps|cv|fonts|personal|showreel|social|useful|vibes)/?$ /other-pages/$1/ [R=301,L,NC]
+RewriteRule ^(crown\-caps|cv|fonts|personal|showreel|social|useful|vibes)/?$ /other-pages/$1/ [R=301,L,NC]
 
 
 # Personal projects
-RewriteRule ^(1523tv|birthday|desktops|kfbrand|minecraft-posters|posters)/?$ /personal-projects/$1/ [R=301,L,NC]
+RewriteRule ^(1523tv|birthday|desktops|kfbrand|minecraft\-posters|posters)/?$ /personal-projects/$1/ [R=301,L,NC]
 
 
 # Projects
-RewriteRule ^(1ppc|aesthete|almaz|amusevill|amusics|bio-point|default|lumet|mix|morfinizm|morfinizm-lyrics|moti|ohmt|oqun|stickers|wild-mathing)/?$ /projects/$1/ [R=301,L,NC]
+RewriteRule ^(1ppc|aesthete|almaz|amusevill|amusics|bio\-point|default|lumet|mix|morfinizm|morfinizm\-lyrics|moti|ohmt|oqun|stickers|wild\-mathing)/?$ /projects/$1/ [R=301,L,NC]
 
 
 # Service pages
-RewriteRule ^(404|all-pages)/?$ /service-pages/$1/ [R=301,L,NC]
+RewriteRule ^(404|all\-pages)/?$ /service-pages/$1/ [R=301,L,NC]
