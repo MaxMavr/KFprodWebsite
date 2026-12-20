@@ -1,6 +1,7 @@
 junk/
 .vscode/
 download-res/
+__pycache__/
 
 *.mp4
 
