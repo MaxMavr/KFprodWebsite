@@ -1,0 +1,2 @@
+server-scripts/**/*.py text eol=lf
+server-scripts/**/.htaccess text eol=lf

@@ -2,6 +2,7 @@ junk/
 .vscode/
 download-res/
 __pycache__/
+.runtime/
 
 *.mp4
 

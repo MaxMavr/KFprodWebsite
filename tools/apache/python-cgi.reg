@@ -1,0 +1,4 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.py\Shell\ExecCGI\Command]
+@="\"C:\\Program Files\\Python314\\python.exe\" \"%1\" %*"
